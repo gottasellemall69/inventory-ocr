@@ -1,0 +1,28 @@
+{
+  "name": "yugioh-card-recognition",
+  "version": "1.0.0",
+  "description": "Yu-Gi-Oh card recognition and inventory management tool",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "form-data": "^4.0.0",
+    "fuse.js": "^7.0.0",
+    "next": "^16.2.1",
+    "papaparse": "^5.5.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tesseract.js": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/papaparse": "^5.3.14",
+    "autoprefixer": "^10.0.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.1"
+  }
+}
