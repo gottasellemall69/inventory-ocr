@@ -10,7 +10,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "form-data": "^4.0.0",
+    "form-data": "^4.0.6",
     "fuse.js": "^7.0.0",
     "next": "^16.2.1",
     "papaparse": "^5.5.3",
